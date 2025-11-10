@@ -61,3 +61,7 @@ Use the included `validate_yoloExport.py` script to visualize segmentation or bo
 - This will create a file like: `overlay_verification.jpg`  wihch is `output_path`
 - It shows the segmentation masks or polygons blended with the original image.
 - If the shapes align correctly with the object boundaries, your conversion is successful.
+## References
+
+* [Ultralytics JSON2YOLO ](https://github.com/ultralytics/JSON2YOLO)
+* [Ultralytics converter](https://github.com/hujiecpp/PE3R/blob/6f988ebd3e2bc8192843be42eb59c99acd2852f2/modules/ultralytics/yolo/data/converter.py#L118)
