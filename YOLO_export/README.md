@@ -57,6 +57,7 @@ Use the included `validate_yoloExport.py` script to visualize segmentation or bo
     ```bash
     python validate_yoloExport.py
 
-This will create a file like: `overlay_verification.jpg`  
-It shows the segmentation masks or polygons blended with the original image.
-If the shapes align correctly with the object boundaries, your conversion is successful.
+- change the corresponding file used image and label in place of `image_path` and `label_path` in `validate_yoloExport.py`
+- This will create a file like: `overlay_verification.jpg`  wihch is `output_path`
+- It shows the segmentation masks or polygons blended with the original image.
+- If the shapes align correctly with the object boundaries, your conversion is successful.

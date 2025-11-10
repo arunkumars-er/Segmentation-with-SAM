@@ -12,7 +12,7 @@ It includes:
 
 ---
 
-## 📦 Overview
+##  Overview
 
 This setup connects **Label Studio** (for annotation) with the **Label Studio ML Backend** running the **Advanced Segment Anything Model**.
 
@@ -35,9 +35,9 @@ All running locally on CPU or GPU.
 
 ---
 
-## ⚙️ Step-by-Step Setup
+## Step-by-Step Setup
 
-### 1️⃣ Install Label Studio
+### 1️ Install Label Studio
 
 ```bash
 python -m venv venv
@@ -57,7 +57,7 @@ Then open:
 
 ---
 
-### 2️⃣ Get Your Access Token
+### 2️ Get Your Access Token
 
 Inside Label Studio UI:
 
@@ -66,7 +66,7 @@ Inside Label Studio UI:
 
 ---
 
-### 3️⃣ Clone the ML Backend Repository
+### 3️ Clone the ML Backend Repository
 
 ```bash
 git clone https://github.com/HumanSignal/label-studio-ml-backend
@@ -75,7 +75,7 @@ cd label-studio-ml-backend/label_studio_ml/examples/segment_anything_model
 
 ---
 
-### 4️⃣ Install Python Dependencies
+### 4️ Install Python Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -83,7 +83,7 @@ pip install -r requirements.txt
 
 ---
 
-### 5️⃣ Download AdvancedSAM / MobileSAM Model Weights
+### 5️ Download AdvancedSAM / MobileSAM Model Weights
 
 You can download all model weights with:
 
@@ -99,7 +99,7 @@ Confirm that you have:
 
 ---
 
-### 6️⃣ Set Environment Variables
+### 6️ Set Environment Variables
 
 Now configure Label Studio + SAM integration:
 
@@ -122,7 +122,7 @@ export MOBILESAM_CHECKPOINT=models/mobile_sam.pt
 
 ---
 
-### 7️⃣ Start the AdvancedSAM Backend
+### 7️ Start the AdvancedSAM Backend
 
 Run the backend WSGI server manually:
 
@@ -141,7 +141,7 @@ This means your **AdvancedSAM backend** is running locally on port **9090**.
 
 ---
 
-### 8️⃣ Connect the Model to Label Studio
+### 8️ Connect the Model to Label Studio
 
 In Label Studio:
 
@@ -218,7 +218,7 @@ check the interactive annotation tools
 
 ---
 
-## 💾 Exporting Annotations
+## Exporting Annotations
 
 Since AdvancedSAM uses brush-style labels, use the following export types:
 
@@ -248,7 +248,7 @@ python _wsgi.py
 
 ---
 
-## ⚡ Tips
+##  Tips
 
 * Use **MobileSAM** for CPU or lightweight GPU inference (~1s/image)
 * Use **SAM** for high-accuracy masks (requires strong GPU)
