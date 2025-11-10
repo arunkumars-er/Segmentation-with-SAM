@@ -26,15 +26,6 @@ All running locally on CPU or GPU.
 
 ---
 
-## Requirements
-
-* Python 3.9+
-* Git
-* At least 4 GB RAM (8 GB recommended)
-* GPU (optional, for faster inference)
-
----
-
 ## Step-by-Step Setup
 
 ### 1️ Install Label Studio
@@ -151,7 +142,7 @@ In Label Studio:
 
    * **Title:** Advanced SAM (Local)
    * **URL:** `http://127.0.0.1:9090`
-4. Click **Validate and Save** ✅
+4. Click **Validate and Save** 
 
 You’re now connected!
 
